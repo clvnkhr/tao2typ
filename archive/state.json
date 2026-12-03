@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_discovered_at": "2026-12-02T03:06:50.323240+00:00",
+  "last_discovered_at": "2026-12-03T07:52:24.875069+00:00",
   "posts": {
     "7": {
       "id": 7,
@@ -24847,17 +24847,17 @@
       "title": "An inverse theorem for the Gowers U^4 norm",
       "published_at": "2009-12-02T14:30:16-08:00",
       "modified_at": "2009-12-03T13:00:26-08:00",
-      "last_checked_at": "2026-10-14T08:50:28.317473+00:00",
-      "last_attempted_at": "2026-10-14T16:35:57.497213+00:00",
+      "last_checked_at": "2026-12-03T07:53:15.963572+00:00",
+      "last_attempted_at": "2026-12-03T07:53:09.086800+00:00",
       "converted_at": "2026-10-14T16:35:57.678895+00:00",
       "converted_modified_at": "2009-12-03T13:00:26-08:00",
-      "next_check_at": "2026-12-02T08:00:00+00:00",
+      "next_check_at": "2027-12-02T08:00:00+00:00",
       "content_sha256": "2456941193273d8aa22ab8dc461c04eecc2a45fd4835aa532f5157e98c8c23f9",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/an-inverse-theorem-for-the-gowers-u4-norm.pdf",
       "ir": "ir/an-inverse-theorem-for-the-gowers-u4-norm.json.gz",
       "typst": "typst/an-inverse-theorem-for-the-gowers-u4-norm.typ.gz",
-      "source_manifest": "raw/an-inverse-theorem-for-the-gowers-u4-norm/20261014T085026.129292Z/manifest.json.gz",
+      "source_manifest": "raw/an-inverse-theorem-for-the-gowers-u4-norm/20261203T075309.162574Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -37717,17 +37717,17 @@
       "title": "254B, Notes 1: Basic theory of expander graphs",
       "published_at": "2011-12-02T12:57:52-08:00",
       "modified_at": "2023-02-11T08:37:08-08:00",
-      "last_checked_at": "2026-10-14T09:21:34.368114+00:00",
-      "last_attempted_at": "2026-10-14T16:36:43.532447+00:00",
-      "converted_at": "2026-10-14T16:36:44.492771+00:00",
+      "last_checked_at": "2026-12-03T07:53:42.696716+00:00",
+      "last_attempted_at": "2026-12-03T07:53:16.075823+00:00",
+      "converted_at": "2026-12-03T07:53:42.018300+00:00",
       "converted_modified_at": "2023-02-11T08:37:08-08:00",
-      "next_check_at": "2026-12-02T08:00:00+00:00",
-      "content_sha256": "e107a98997a37407c2974d289ea6462e7328e8bce4eef863da7ecc9fa127e359",
+      "next_check_at": "2027-12-02T08:00:00+00:00",
+      "content_sha256": "91fbc47f6121b4d4afe643f22df63a799bb40410e8f3040eb05bdefdbc0882bb",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/245b-notes-1-basic-theory-of-expander-graphs.pdf",
       "ir": "ir/245b-notes-1-basic-theory-of-expander-graphs.json.gz",
       "typst": "typst/245b-notes-1-basic-theory-of-expander-graphs.typ.gz",
-      "source_manifest": "raw/245b-notes-1-basic-theory-of-expander-graphs/20261014T092109.985517Z/manifest.json.gz",
+      "source_manifest": "raw/245b-notes-1-basic-theory-of-expander-graphs/20261203T075316.158990Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -52278,17 +52278,17 @@
       "title": "A conjectural local Fourier-uniformity of the Liouville function",
       "published_at": "2015-12-02T13:50:50-08:00",
       "modified_at": "2015-12-08T09:23:10-08:00",
-      "last_checked_at": "2026-10-14T10:28:54.236645+00:00",
-      "last_attempted_at": "2026-10-14T16:37:51.373922+00:00",
+      "last_checked_at": "2026-12-03T07:53:47.996198+00:00",
+      "last_attempted_at": "2026-12-03T07:53:42.783403+00:00",
       "converted_at": "2026-10-14T16:37:51.680226+00:00",
       "converted_modified_at": "2015-12-08T09:23:10-08:00",
-      "next_check_at": "2026-12-02T08:00:00+00:00",
+      "next_check_at": "2027-12-02T08:00:00+00:00",
       "content_sha256": "dee0a59299fd1fee8fd2e8771f91702853bfb91aacff90feffde95c3aba937e6",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/a-conjectural-local-fourier-uniformity-of-the-liouville-function.pdf",
       "ir": "ir/a-conjectural-local-fourier-uniformity-of-the-liouville-function.json.gz",
       "typst": "typst/a-conjectural-local-fourier-uniformity-of-the-liouville-function.typ.gz",
-      "source_manifest": "raw/a-conjectural-local-fourier-uniformity-of-the-liouville-function/20261014T102852.623182Z/manifest.json.gz",
+      "source_manifest": "raw/a-conjectural-local-fourier-uniformity-of-the-liouville-function/20261203T075342.869743Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -79988,17 +79988,17 @@
       "title": "Egoless Mathematics in the AI Era",
       "published_at": "2026-11-02T10:54:00-08:00",
       "modified_at": "2026-10-31T10:55:53-08:00",
-      "last_checked_at": "2026-11-20T15:39:28.939442+00:00",
-      "last_attempted_at": "2026-11-20T15:39:06.207217+00:00",
-      "converted_at": "2026-11-20T15:39:28.765280+00:00",
+      "last_checked_at": "2026-12-03T07:54:09.197987+00:00",
+      "last_attempted_at": "2026-12-03T07:53:48.100629+00:00",
+      "converted_at": "2026-12-03T07:54:08.970421+00:00",
       "converted_modified_at": "2026-10-31T10:55:53-08:00",
-      "next_check_at": "2026-12-02T18:54:00+00:00",
-      "content_sha256": "41ded209e0dd77fe2e74b9c08fc6f22461df4b62ebe1d9e3e42902cdf47a14bb",
+      "next_check_at": "2027-11-02T08:00:00+00:00",
+      "content_sha256": "e6f165dca9d3f0b2c4b0ef60ca56927c77de8235c4a81e4ff0c2132806484876",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/egoless-mathematics-in-the-ai-era.pdf",
       "ir": "ir/egoless-mathematics-in-the-ai-era.json.gz",
       "typst": "typst/egoless-mathematics-in-the-ai-era.typ.gz",
-      "source_manifest": "raw/egoless-mathematics-in-the-ai-era/20261120T153906.274240Z/manifest.json.gz",
+      "source_manifest": "raw/egoless-mathematics-in-the-ai-era/20261203T075348.185850Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81155,17 +81155,17 @@
       "title": "G.R.H. Polymath",
       "published_at": "2026-11-24T21:29:41-08:00",
       "modified_at": "2026-11-30T15:59:37-08:00",
-      "last_checked_at": "2026-12-02T03:09:04.595029+00:00",
-      "last_attempted_at": "2026-12-02T03:08:41.212458+00:00",
-      "converted_at": "2026-12-02T03:09:04.425535+00:00",
+      "last_checked_at": "2026-12-03T07:53:04.128129+00:00",
+      "last_attempted_at": "2026-12-03T07:52:37.132853+00:00",
+      "converted_at": "2026-12-03T07:53:03.923400+00:00",
       "converted_modified_at": "2026-11-30T15:59:37-08:00",
-      "next_check_at": "2026-12-02T05:29:41+00:00",
-      "content_sha256": "7c99ba22cd7cbe6504c2ec4e20cf74b8ee3659f9b834d558210a343d6e3356b3",
+      "next_check_at": "2026-12-25T05:29:41+00:00",
+      "content_sha256": "b76521e388f15018ab4c5a48e144f0a4aef85a845e47fc7bc62da68106f925d5",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/g-r-h-polymath.pdf",
       "ir": "ir/g-r-h-polymath.json.gz",
       "typst": "typst/g-r-h-polymath.typ.gz",
-      "source_manifest": "raw/g-r-h-polymath/20261202T030841.333974Z/manifest.json.gz",
+      "source_manifest": "raw/g-r-h-polymath/20261203T075237.208275Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81214,7 +81214,12 @@
         "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700223",
         "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700221",
         "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700226",
-        "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700217"
+        "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700217",
+        "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700272",
+        "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700268",
+        "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700262",
+        "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700261",
+        "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700255"
       ],
       "tags": [
         {
@@ -81276,17 +81281,17 @@
       "title": "On a Physicist’s Version of Proofs and Prompts",
       "published_at": "2026-11-30T15:57:07-08:00",
       "modified_at": "2026-11-30T17:10:52-08:00",
-      "last_checked_at": "2026-12-02T03:09:08.514921+00:00",
-      "last_attempted_at": "2026-12-02T03:09:04.723675+00:00",
-      "converted_at": "2026-12-02T03:09:08.441778+00:00",
+      "last_checked_at": "2026-12-03T07:53:09.008638+00:00",
+      "last_attempted_at": "2026-12-03T07:53:04.214948+00:00",
+      "converted_at": "2026-12-03T07:53:08.920175+00:00",
       "converted_modified_at": "2026-11-30T17:10:52-08:00",
       "next_check_at": "2026-12-07T23:57:07+00:00",
-      "content_sha256": "2bc443072d18d27091cb06227aed8dabc3b3f813e46497968501385e660becec",
+      "content_sha256": "e65ada8315625e9e6da4a16850dec9d39615aabd5442630d266504054c57f520",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/on-a-physicists-version-of-proofs-and-prompts.pdf",
       "ir": "ir/on-a-physicists-version-of-proofs-and-prompts.json.gz",
       "typst": "typst/on-a-physicists-version-of-proofs-and-prompts.typ.gz",
-      "source_manifest": "raw/on-a-physicists-version-of-proofs-and-prompts/20261202T030904.795302Z/manifest.json.gz",
+      "source_manifest": "raw/on-a-physicists-version-of-proofs-and-prompts/20261203T075304.290489Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81294,7 +81299,9 @@
         "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/#comment-700251",
         "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/#comment-700250",
         "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/#comment-700237",
-        "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/#comment-700229"
+        "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/#comment-700229",
+        "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/#comment-700274",
+        "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/#comment-700271"
       ],
       "tags": [
         {
@@ -81349,6 +81356,59 @@
           "parent_id": 47932
         }
       ]
+    },
+    "18804": {
+      "id": 18804,
+      "url": "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/",
+      "title": "Even more of my interviews and talks",
+      "published_at": "2026-12-02T15:04:27-08:00",
+      "modified_at": "2026-12-02T15:04:27-08:00",
+      "last_checked_at": "2026-12-03T07:54:10.101684+00:00",
+      "last_attempted_at": "2026-12-03T07:54:09.279816+00:00",
+      "converted_at": "2026-12-03T07:54:10.050217+00:00",
+      "converted_modified_at": "2026-12-02T15:04:27-08:00",
+      "next_check_at": "2026-12-09T23:04:27+00:00",
+      "content_sha256": "322b7f9a67532162a2101fc177f35a52735748673c4f8394970f0621563eba7c",
+      "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
+      "pdf": "pdfs/even-more-of-my-interviews-and-talks.pdf",
+      "ir": "ir/even-more-of-my-interviews-and-talks.json.gz",
+      "typst": "typst/even-more-of-my-interviews-and-talks.typ.gz",
+      "source_manifest": "raw/even-more-of-my-interviews-and-talks/20261203T075409.388488Z/manifest.json.gz",
+      "last_error": null,
+      "pending_comments": [],
+      "seen_comments": [],
+      "tags": [
+        {
+          "id": 14067,
+          "name": "AI",
+          "slug": "ai",
+          "url": "https://terrytao.wordpress.com/tag/ai/",
+          "parent_id": null
+        },
+        {
+          "id": 787514319,
+          "name": "six math essentials",
+          "slug": "six-math-essentials",
+          "url": "https://terrytao.wordpress.com/tag/six-math-essentials/",
+          "parent_id": null
+        }
+      ],
+      "categories": [
+        {
+          "id": 352,
+          "name": "opinion",
+          "slug": "opinion",
+          "url": "https://terrytao.wordpress.com/?cat=352",
+          "parent_id": 0
+        },
+        {
+          "id": 739,
+          "name": "talk",
+          "slug": "talk",
+          "url": "https://terrytao.wordpress.com/?cat=739",
+          "parent_id": 0
+        }
+      ]
     }
   },
   "daily_attempts": {
@@ -81400,6 +81460,7 @@
     "2026-11-28": 11,
     "2026-11-29": 11,
     "2026-11-30": 9,
-    "2026-12-02": 11
+    "2026-12-02": 11,
+    "2026-12-03": 7
   }
 }
