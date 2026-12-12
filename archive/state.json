@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_discovered_at": "2026-12-11T23:45:54.904477+00:00",
+  "last_discovered_at": "2026-12-12T22:30:22.606736+00:00",
   "posts": {
     "7": {
       "id": 7,
@@ -37900,17 +37900,17 @@
       "title": "Random matrices: The Four Moment Theorem for Wigner ensembles",
       "published_at": "2011-12-12T09:01:18-08:00",
       "modified_at": "2011-12-13T21:12:23-08:00",
-      "last_checked_at": "2026-10-14T09:21:45.295025+00:00",
-      "last_attempted_at": "2026-10-14T16:36:43.848687+00:00",
+      "last_checked_at": "2026-12-12T22:31:16.756340+00:00",
+      "last_attempted_at": "2026-12-12T22:31:12.857571+00:00",
       "converted_at": "2026-10-14T16:36:43.871511+00:00",
       "converted_modified_at": "2011-12-13T21:12:23-08:00",
-      "next_check_at": "2026-12-12T08:00:00+00:00",
+      "next_check_at": "2027-12-12T08:00:00+00:00",
       "content_sha256": "6145369e8fb0f85c976ccbb0a11281be77ae924a5641520ed0f81890e84d44d0",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/random-matrices-the-four-moment-theorem-for-wigner-ensembles.pdf",
       "ir": "ir/random-matrices-the-four-moment-theorem-for-wigner-ensembles.json.gz",
       "typst": "typst/random-matrices-the-four-moment-theorem-for-wigner-ensembles.typ.gz",
-      "source_manifest": "raw/random-matrices-the-four-moment-theorem-for-wigner-ensembles/20261014T092142.683793Z/manifest.json.gz",
+      "source_manifest": "raw/random-matrices-the-four-moment-theorem-for-wigner-ensembles/20261212T223112.928313Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -80542,17 +80542,17 @@
       "title": "Lean Grimoire",
       "published_at": "2026-11-11T18:36:00-08:00",
       "modified_at": "2026-11-11T22:41:51-08:00",
-      "last_checked_at": "2026-11-30T19:33:10.888147+00:00",
-      "last_attempted_at": "2026-11-30T19:32:45.233034+00:00",
+      "last_checked_at": "2026-12-12T22:31:39.853423+00:00",
+      "last_attempted_at": "2026-12-12T22:31:16.854844+00:00",
       "converted_at": "2026-11-30T19:33:10.117520+00:00",
       "converted_modified_at": "2026-11-11T22:41:51-08:00",
-      "next_check_at": "2026-12-12T02:36:00+00:00",
+      "next_check_at": "2027-11-11T08:00:00+00:00",
       "content_sha256": "3f844008e765e140ce2c0a19b79ac600dd8ca47b2048a914f5d40a746abe2415",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/lean-grimoire.pdf",
       "ir": "ir/lean-grimoire.json.gz",
       "typst": "typst/lean-grimoire.typ.gz",
-      "source_manifest": "raw/lean-grimoire/20261130T193245.312409Z/manifest.json.gz",
+      "source_manifest": "raw/lean-grimoire/20261212T223116.926517Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81170,17 +81170,17 @@
       "title": "G.R.H. Polymath",
       "published_at": "2026-11-24T21:29:41-08:00",
       "modified_at": "2026-11-30T15:59:37-08:00",
-      "last_checked_at": "2026-12-11T23:46:36.173271+00:00",
-      "last_attempted_at": "2026-12-11T23:46:07.289778+00:00",
-      "converted_at": "2026-12-11T23:46:35.976146+00:00",
+      "last_checked_at": "2026-12-12T22:31:03.863757+00:00",
+      "last_attempted_at": "2026-12-12T22:30:34.919032+00:00",
+      "converted_at": "2026-12-12T22:31:03.664597+00:00",
       "converted_modified_at": "2026-11-30T15:59:37-08:00",
       "next_check_at": "2026-12-25T05:29:41+00:00",
-      "content_sha256": "d3313b22d20ad650346111c9b8edafa812824c90e5707afa39afda0bd18a2e80",
+      "content_sha256": "0db467902b50f274f076f69e338efda65bbb397223e1452b5523458075b5854c",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/g-r-h-polymath.pdf",
       "ir": "ir/g-r-h-polymath.json.gz",
       "typst": "typst/g-r-h-polymath.typ.gz",
-      "source_manifest": "raw/g-r-h-polymath/20261211T234607.361970Z/manifest.json.gz",
+      "source_manifest": "raw/g-r-h-polymath/20261212T223034.992388Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81236,7 +81236,8 @@
         "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700261",
         "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700255",
         "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700495",
-        "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700516"
+        "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700516",
+        "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/#comment-700522"
       ],
       "tags": [
         {
@@ -81514,17 +81515,17 @@
       "title": "New SAIR competition: the Understanding challenge",
       "published_at": "2026-12-04T14:12:00-08:00",
       "modified_at": "2026-12-04T16:22:41-08:00",
-      "last_checked_at": "2026-12-11T23:47:32.095335+00:00",
-      "last_attempted_at": "2026-12-11T23:47:24.253162+00:00",
-      "converted_at": "2026-12-10T23:11:55.763203+00:00",
+      "last_checked_at": "2026-12-12T22:31:12.779900+00:00",
+      "last_attempted_at": "2026-12-12T22:31:03.941877+00:00",
+      "converted_at": "2026-12-12T22:31:12.687492+00:00",
       "converted_modified_at": "2026-12-04T16:22:41-08:00",
       "next_check_at": "2027-01-04T22:12:00+00:00",
-      "content_sha256": "09fbe3e3da75ba44422970ff025dee9751543335c3f56a37affbd2b687bfd6a0",
+      "content_sha256": "2daf7ba17c019182b364745f0847b49f95e39ecc0ebd5c7274c10772c28e5345",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/new-sair-competition-the-understanding-challenge.pdf",
       "ir": "ir/new-sair-competition-the-understanding-challenge.json.gz",
       "typst": "typst/new-sair-competition-the-understanding-challenge.typ.gz",
-      "source_manifest": "raw/new-sair-competition-the-understanding-challenge/20261211T234724.324492Z/manifest.json.gz",
+      "source_manifest": "raw/new-sair-competition-the-understanding-challenge/20261212T223104.013248Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81542,7 +81543,8 @@
         "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/#comment-700390",
         "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/#comment-700447",
         "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/#comment-700482",
-        "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/#comment-700475"
+        "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/#comment-700475",
+        "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/#comment-700521"
       ],
       "tags": [
         {
@@ -81760,6 +81762,7 @@
     "2026-12-08": 11,
     "2026-12-09": 11,
     "2026-12-10": 11,
-    "2026-12-11": 9
+    "2026-12-11": 9,
+    "2026-12-12": 4
   }
 }
