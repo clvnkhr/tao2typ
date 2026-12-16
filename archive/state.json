@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_discovered_at": "2026-12-15T02:14:18.741838+00:00",
+  "last_discovered_at": "2026-12-16T02:29:50.914451+00:00",
   "posts": {
     "7": {
       "id": 7,
@@ -32737,20 +32737,22 @@
       "title": "Rohlin’s problem on strongly mixing systems",
       "published_at": "2011-03-09T13:31:31-08:00",
       "modified_at": "2011-03-09T13:31:32-08:00",
-      "last_checked_at": "2026-10-14T09:06:40.985835+00:00",
-      "last_attempted_at": "2026-10-14T16:36:25.995356+00:00",
-      "converted_at": "2026-10-14T16:36:26.024035+00:00",
+      "last_checked_at": "2026-12-16T02:30:10.215195+00:00",
+      "last_attempted_at": "2026-12-16T02:30:03.205072+00:00",
+      "converted_at": "2026-12-16T02:30:10.002863+00:00",
       "converted_modified_at": "2011-03-09T13:31:32-08:00",
       "next_check_at": "2027-03-09T08:00:00+00:00",
-      "content_sha256": "61af9453d4565c01b09b2116756dc1e2b3e578296953da13b80b28733635626d",
+      "content_sha256": "f74f64da6ad4e07af733db902a4871c59f58814295b871b37f3476c627140550",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/rohlins-problem-on-strongly-mixing-systems.pdf",
       "ir": "ir/rohlins-problem-on-strongly-mixing-systems.json.gz",
       "typst": "typst/rohlins-problem-on-strongly-mixing-systems.typ.gz",
-      "source_manifest": "raw/rohlins-problem-on-strongly-mixing-systems/20261014T090639.600652Z/manifest.json.gz",
+      "source_manifest": "raw/rohlins-problem-on-strongly-mixing-systems/20261216T023003.302983Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
-      "seen_comments": [],
+      "seen_comments": [
+        "https://terrytao.wordpress.com/2011/03/09/rohlins-problem-on-strongly-mixing-systems/#comment-700632"
+      ],
       "tags": [
         {
           "id": 1831136,
@@ -48817,17 +48819,17 @@
       "title": "254A, Supplement 3: The Gamma function and the functional equation (optional)",
       "published_at": "2014-12-15T11:48:07-08:00",
       "modified_at": "2025-09-29T13:14:54-08:00",
-      "last_checked_at": "2026-10-14T10:22:51.610640+00:00",
-      "last_attempted_at": "2026-10-14T16:37:33.593087+00:00",
-      "converted_at": "2026-10-14T16:37:34.122921+00:00",
+      "last_checked_at": "2026-12-16T02:31:52.196275+00:00",
+      "last_attempted_at": "2026-12-16T02:31:35.026258+00:00",
+      "converted_at": "2026-12-16T02:31:50.121057+00:00",
       "converted_modified_at": "2025-09-29T13:14:54-08:00",
-      "next_check_at": "2026-12-15T08:00:00+00:00",
-      "content_sha256": "59d13e1f2bcec411b2773ee694153e44e970dd925e476b1b647231cb0a7bf557",
+      "next_check_at": "2027-12-15T08:00:00+00:00",
+      "content_sha256": "a760ba356d6183fb24d6f653888a4bf06567257fd5e37720cccec430b1114f09",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/254a-supplement-3-the-gamma-function-and-the-functional-equation-optional.pdf",
       "ir": "ir/254a-supplement-3-the-gamma-function-and-the-functional-equation-optional.json.gz",
       "typst": "typst/254a-supplement-3-the-gamma-function-and-the-functional-equation-optional.typ.gz",
-      "source_manifest": "raw/254a-supplement-3-the-gamma-function-and-the-functional-equation-optional/20261014T102243.522685Z/manifest.json.gz",
+      "source_manifest": "raw/254a-supplement-3-the-gamma-function-and-the-functional-equation-optional/20261216T023135.119360Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -72667,17 +72669,17 @@
       "title": "The maximal length of the Erdős–Herzog–Piranian lemniscate in high degree",
       "published_at": "2025-12-15T22:18:34-08:00",
       "modified_at": "2025-12-17T10:40:55-08:00",
-      "last_checked_at": "2026-10-14T11:15:17.199041+00:00",
-      "last_attempted_at": "2026-10-14T16:39:20.847501+00:00",
+      "last_checked_at": "2026-12-16T02:31:56.599264+00:00",
+      "last_attempted_at": "2026-12-16T02:31:52.323424+00:00",
       "converted_at": "2026-10-14T16:39:21.058487+00:00",
       "converted_modified_at": "2025-12-17T10:40:55-08:00",
-      "next_check_at": "2026-12-15T08:00:00+00:00",
+      "next_check_at": "2027-12-15T08:00:00+00:00",
       "content_sha256": "cc685bf73a0a46dbf08419491e95198244bff82f8642c953d7e0b1f25c80c77a",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/the-maximal-length-of-the-erdos-herzog-piranian-lemniscate-in-high-degree.pdf",
       "ir": "ir/the-maximal-length-of-the-erdos-herzog-piranian-lemniscate-in-high-degree.json.gz",
       "typst": "typst/the-maximal-length-of-the-erdos-herzog-piranian-lemniscate-in-high-degree.typ.gz",
-      "source_manifest": "raw/the-maximal-length-of-the-erdos-herzog-piranian-lemniscate-in-high-degree/20261014T111514.746329Z/manifest.json.gz",
+      "source_manifest": "raw/the-maximal-length-of-the-erdos-herzog-piranian-lemniscate-in-high-degree/20261216T023152.416996Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -74958,17 +74960,17 @@
       "title": "A Severe Misalignment of AI in Mathematics",
       "published_at": "2026-09-11T09:27:46-08:00",
       "modified_at": "2026-09-12T22:11:30-08:00",
-      "last_checked_at": "2026-12-02T03:08:41.151227+00:00",
-      "last_attempted_at": "2026-12-02T03:07:29.982864+00:00",
-      "converted_at": "2026-12-02T03:08:39.848758+00:00",
+      "last_checked_at": "2026-12-16T02:31:22.490103+00:00",
+      "last_attempted_at": "2026-12-16T02:30:10.320277+00:00",
+      "converted_at": "2026-12-16T02:31:21.156552+00:00",
       "converted_modified_at": "2026-09-12T22:11:30-08:00",
       "next_check_at": "2027-09-11T08:00:00+00:00",
-      "content_sha256": "db8409483f2bfe4463208bb201c54e4fd0ff19372de7bff610ab923a46c60f0f",
+      "content_sha256": "8132199d560beea0767fff8f2fbf7885d59595897856a3b07acdaf6bd5d246e1",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/a-severe-misalignment-of-ai-in-mathematics.pdf",
       "ir": "ir/a-severe-misalignment-of-ai-in-mathematics.json.gz",
       "typst": "typst/a-severe-misalignment-of-ai-in-mathematics.typ.gz",
-      "source_manifest": "raw/a-severe-misalignment-of-ai-in-mathematics/20261202T030730.036840Z/manifest.json.gz",
+      "source_manifest": "raw/a-severe-misalignment-of-ai-in-mathematics/20261216T023010.422542Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -74985,7 +74987,8 @@
         "https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/#comment-700084",
         "https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/#comment-700132",
         "https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/#comment-700121",
-        "https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/#comment-700235"
+        "https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/#comment-700235",
+        "https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/#comment-700623"
       ],
       "tags": [
         {
@@ -81734,17 +81737,17 @@
       "title": "More posts, repositories, interviews",
       "published_at": "2026-12-13T14:07:23-08:00",
       "modified_at": "2026-12-13T14:10:46-08:00",
-      "last_checked_at": "2026-12-15T02:16:35.881865+00:00",
-      "last_attempted_at": "2026-12-15T02:16:32.083133+00:00",
-      "converted_at": "2026-12-15T02:16:35.818960+00:00",
+      "last_checked_at": "2026-12-16T02:31:30.960921+00:00",
+      "last_attempted_at": "2026-12-16T02:31:22.583845+00:00",
+      "converted_at": "2026-12-16T02:31:30.842055+00:00",
       "converted_modified_at": "2026-12-13T14:10:46-08:00",
       "next_check_at": "2026-12-20T22:07:23+00:00",
-      "content_sha256": "41f83213cc4cdc4a0bd0e0dc7c3723b1fc67a2f2a0e575134f4dbf781d97b0d7",
+      "content_sha256": "6c7e838698973eaf393175bdf923a27d3c203a4e5771fe3c886bdcf9bc8e198b",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/more-posts-repositories.pdf",
       "ir": "ir/more-posts-repositories.json.gz",
       "typst": "typst/more-posts-repositories.typ.gz",
-      "source_manifest": "raw/more-posts-repositories/20261215T021632.155096Z/manifest.json.gz",
+      "source_manifest": "raw/more-posts-repositories/20261216T023122.683665Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81753,7 +81756,13 @@
         "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700583",
         "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700581",
         "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700576",
-        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700563"
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700563",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700634",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700627",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700621",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700617",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700616",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700615"
       ],
       "tags": [],
       "categories": [
@@ -81769,6 +81778,74 @@
           "name": "opinion",
           "slug": "opinion",
           "url": "https://terrytao.wordpress.com/?cat=352",
+          "parent_id": 0
+        }
+      ]
+    },
+    "18834": {
+      "id": 18834,
+      "url": "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/",
+      "title": "A motivated explanation of the negative solution to the invariant subspace problem",
+      "published_at": "2026-12-15T10:07:52-08:00",
+      "modified_at": "2026-12-15T10:07:52-08:00",
+      "last_checked_at": "2026-12-16T02:31:34.926096+00:00",
+      "last_attempted_at": "2026-12-16T02:31:31.052961+00:00",
+      "converted_at": "2026-12-16T02:31:34.841061+00:00",
+      "converted_modified_at": "2026-12-15T10:07:52-08:00",
+      "next_check_at": "2026-12-22T18:07:52+00:00",
+      "content_sha256": "b733bf83d9601460e0deb583a42b7bfe900a5d3f96e327841d85f5c206e795fa",
+      "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
+      "pdf": "pdfs/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem.pdf",
+      "ir": "ir/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem.json.gz",
+      "typst": "typst/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem.typ.gz",
+      "source_manifest": "raw/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/20261216T023131.142158Z/manifest.json.gz",
+      "last_error": null,
+      "pending_comments": [],
+      "seen_comments": [
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700635",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700633",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700630",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700629",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700628",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700624",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700619"
+      ],
+      "tags": [
+        {
+          "id": 38325435,
+          "name": "invariant subspace problem",
+          "slug": "invariant-subspace-problem",
+          "url": "https://terrytao.wordpress.com/tag/invariant-subspace-problem/",
+          "parent_id": null
+        },
+        {
+          "id": 794379141,
+          "name": "motivated explanation",
+          "slug": "motivated-explanation",
+          "url": "https://terrytao.wordpress.com/tag/motivated-explanation/",
+          "parent_id": null
+        }
+      ],
+      "categories": [
+        {
+          "id": 162892,
+          "name": "expository",
+          "slug": "expository",
+          "url": "https://terrytao.wordpress.com/?cat=162892",
+          "parent_id": 0
+        },
+        {
+          "id": 1702685,
+          "name": "math.FA",
+          "slug": "math-fa",
+          "url": "https://terrytao.wordpress.com/?cat=1702685",
+          "parent_id": 3582
+        },
+        {
+          "id": 19368,
+          "name": "paper",
+          "slug": "paper",
+          "url": "https://terrytao.wordpress.com/?cat=19368",
           "parent_id": 0
         }
       ]
@@ -81835,6 +81912,7 @@
     "2026-12-11": 9,
     "2026-12-12": 4,
     "2026-12-13": 9,
-    "2026-12-15": 12
+    "2026-12-15": 12,
+    "2026-12-16": 6
   }
 }
