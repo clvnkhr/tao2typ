@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_discovered_at": "2026-12-17T13:30:45.311569+00:00",
+  "last_discovered_at": "2026-12-18T13:03:30.886170+00:00",
   "posts": {
     "7": {
       "id": 7,
@@ -67502,17 +67502,17 @@
       "title": "Special relativity and Middle-Earth",
       "published_at": "2022-12-18T19:54:10-08:00",
       "modified_at": "2023-06-16T09:48:11-08:00",
-      "last_checked_at": "2026-10-14T11:09:07.243652+00:00",
-      "last_attempted_at": "2026-10-14T16:39:05.097796+00:00",
-      "converted_at": "2026-10-14T16:39:05.354168+00:00",
+      "last_checked_at": "2026-12-18T13:04:57.865172+00:00",
+      "last_attempted_at": "2026-12-18T13:04:19.182065+00:00",
+      "converted_at": "2026-12-18T13:04:55.080651+00:00",
       "converted_modified_at": "2023-06-16T09:48:11-08:00",
-      "next_check_at": "2026-12-18T08:00:00+00:00",
-      "content_sha256": "b20f83b0d8e5559c9ff7db0d108df7e45338247e42a570b114246c272b30b7c5",
+      "next_check_at": "2027-12-18T08:00:00+00:00",
+      "content_sha256": "ff39f11609156885fa9c2a516c9bf87b3893ee7d69dbe064552f54d0bbf702e9",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/special-relativity-and-middle-earth.pdf",
       "ir": "ir/special-relativity-and-middle-earth.json.gz",
       "typst": "typst/special-relativity-and-middle-earth.typ.gz",
-      "source_manifest": "raw/special-relativity-and-middle-earth/20261014T110835.782778Z/manifest.json.gz",
+      "source_manifest": "raw/special-relativity-and-middle-earth/20261218T130419.283640Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -73806,23 +73806,24 @@
       "title": "Gilbreath’s conjecture: a Cramér random model and a deterministic analysis",
       "published_at": "2026-07-11T10:59:19-08:00",
       "modified_at": "2026-07-11T10:59:19-08:00",
-      "last_checked_at": "2026-12-15T02:16:10.202584+00:00",
-      "last_attempted_at": "2026-12-15T02:16:02.067470+00:00",
-      "converted_at": "2026-12-15T02:16:09.907535+00:00",
+      "last_checked_at": "2026-12-18T13:03:54.401162+00:00",
+      "last_attempted_at": "2026-12-18T13:03:43.177458+00:00",
+      "converted_at": "2026-12-18T13:03:53.984020+00:00",
       "converted_modified_at": "2026-07-11T10:59:19-08:00",
       "next_check_at": "2027-07-11T08:00:00+00:00",
-      "content_sha256": "1fd37d514026c3bcf7cd6acbf10e63f6a2ac1a2c8c01ebc380e791fd37e8c36b",
+      "content_sha256": "e750303ee992829771cbffb50bad47e215f6fc2b39f201e37ba269fd587a6bfa",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/gilbreaths-conjecture-a-cramer-random-model-and-a-deterministic-analysis.pdf",
       "ir": "ir/gilbreaths-conjecture-a-cramer-random-model-and-a-deterministic-analysis.json.gz",
       "typst": "typst/gilbreaths-conjecture-a-cramer-random-model-and-a-deterministic-analysis.typ.gz",
-      "source_manifest": "raw/gilbreaths-conjecture-a-cramer-random-model-and-a-deterministic-analysis/20261215T021602.138860Z/manifest.json.gz",
+      "source_manifest": "raw/gilbreaths-conjecture-a-cramer-random-model-and-a-deterministic-analysis/20261218T130343.277535Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
         "https://terrytao.wordpress.com/2026/07/11/gilbreaths-conjecture-a-cramer-random-model-and-a-deterministic-analysis/#comment-700364",
         "https://terrytao.wordpress.com/2026/07/11/gilbreaths-conjecture-a-cramer-random-model-and-a-deterministic-analysis/#comment-700577",
-        "https://terrytao.wordpress.com/2026/07/11/gilbreaths-conjecture-a-cramer-random-model-and-a-deterministic-analysis/#comment-700558"
+        "https://terrytao.wordpress.com/2026/07/11/gilbreaths-conjecture-a-cramer-random-model-and-a-deterministic-analysis/#comment-700558",
+        "https://terrytao.wordpress.com/2026/07/11/gilbreaths-conjecture-a-cramer-random-model-and-a-deterministic-analysis/#comment-700669"
       ],
       "tags": [
         {
@@ -81740,17 +81741,17 @@
       "title": "More posts, repositories, interviews",
       "published_at": "2026-12-13T14:07:23-08:00",
       "modified_at": "2026-12-13T14:10:46-08:00",
-      "last_checked_at": "2026-12-17T13:31:09.438324+00:00",
-      "last_attempted_at": "2026-12-17T13:30:57.516960+00:00",
-      "converted_at": "2026-12-17T13:31:09.356143+00:00",
+      "last_checked_at": "2026-12-18T13:04:04.077840+00:00",
+      "last_attempted_at": "2026-12-18T13:03:54.502504+00:00",
+      "converted_at": "2026-12-18T13:04:03.941007+00:00",
       "converted_modified_at": "2026-12-13T14:10:46-08:00",
       "next_check_at": "2026-12-20T22:07:23+00:00",
-      "content_sha256": "5c6ca7078da6b2a316a95c94700298467555b520a0f62c6e1f6760d9b0a875d3",
+      "content_sha256": "104eef2867ae3edf0330a2861b0ac0c5a989cd0f8afdc25249c2f64004e396bc",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/more-posts-repositories.pdf",
       "ir": "ir/more-posts-repositories.json.gz",
       "typst": "typst/more-posts-repositories.typ.gz",
-      "source_manifest": "raw/more-posts-repositories/20261217T133057.582076Z/manifest.json.gz",
+      "source_manifest": "raw/more-posts-repositories/20261218T130354.604949Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81774,7 +81775,9 @@
         "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700639",
         "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700638",
         "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700663",
-        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700657"
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700657",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700676",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700673"
       ],
       "tags": [],
       "categories": [
@@ -81800,17 +81803,17 @@
       "title": "A motivated explanation of the negative solution to the invariant subspace problem",
       "published_at": "2026-12-15T10:07:52-08:00",
       "modified_at": "2026-12-15T10:07:52-08:00",
-      "last_checked_at": "2026-12-17T13:31:22.434528+00:00",
-      "last_attempted_at": "2026-12-17T13:31:09.506111+00:00",
-      "converted_at": "2026-12-17T13:31:22.356635+00:00",
+      "last_checked_at": "2026-12-18T13:04:19.078944+00:00",
+      "last_attempted_at": "2026-12-18T13:04:04.180662+00:00",
+      "converted_at": "2026-12-18T13:04:18.941312+00:00",
       "converted_modified_at": "2026-12-15T10:07:52-08:00",
       "next_check_at": "2026-12-22T18:07:52+00:00",
-      "content_sha256": "8ec2415bfdb5d10372f9526fd4f08c3c206a994b24b258a4a279c2b8c346a69f",
+      "content_sha256": "c1f0eac81526c74bd672f958f31a4a5ed350d40e4760b89b555f4548f53b15bc",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem.pdf",
       "ir": "ir/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem.json.gz",
       "typst": "typst/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem.typ.gz",
-      "source_manifest": "raw/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/20261217T133109.568623Z/manifest.json.gz",
+      "source_manifest": "raw/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/20261218T130404.281045Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81831,7 +81834,11 @@
         "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700660",
         "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700659",
         "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700658",
-        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700656"
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700656",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700682",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700680",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700667",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700664"
       ],
       "tags": [
         {
@@ -81937,6 +81944,7 @@
     "2026-12-13": 9,
     "2026-12-15": 12,
     "2026-12-16": 15,
-    "2026-12-17": 9
+    "2026-12-17": 9,
+    "2026-12-18": 4
   }
 }
