@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_discovered_at": "2026-12-21T15:50:22.506650+00:00",
+  "last_discovered_at": "2026-12-22T14:24:13.489411+00:00",
   "posts": {
     "7": {
       "id": 7,
@@ -32008,17 +32008,17 @@
       "title": "Outliers in the spectrum of iid matrices with bounded rank perturbations",
       "published_at": "2010-12-22T21:08:32-08:00",
       "modified_at": "2011-02-23T08:20:14-08:00",
-      "last_checked_at": "2026-10-14T09:05:53.983133+00:00",
-      "last_attempted_at": "2026-10-14T16:36:24.237417+00:00",
-      "converted_at": "2026-10-14T16:36:24.504541+00:00",
+      "last_checked_at": "2026-12-22T14:25:04.779005+00:00",
+      "last_attempted_at": "2026-12-22T14:24:55.832820+00:00",
+      "converted_at": "2026-12-22T14:25:04.660522+00:00",
       "converted_modified_at": "2011-02-23T08:20:14-08:00",
-      "next_check_at": "2026-12-22T08:00:00+00:00",
-      "content_sha256": "082bc00383047a00b24bd0d8a42ef1c69aaab2bb629fa4dd4099c8780e653da3",
+      "next_check_at": "2027-12-22T08:00:00+00:00",
+      "content_sha256": "c1f5f7c3df259b22fc96bd819a5d3bd6ae95f0121d7700a437c46b5651451a9b",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/outliers-in-the-spectrum-of-iid-matrices-with-bounded-rank-permutations.pdf",
       "ir": "ir/outliers-in-the-spectrum-of-iid-matrices-with-bounded-rank-permutations.json.gz",
       "typst": "typst/outliers-in-the-spectrum-of-iid-matrices-with-bounded-rank-permutations.typ.gz",
-      "source_manifest": "raw/outliers-in-the-spectrum-of-iid-matrices-with-bounded-rank-permutations/20261014T090550.931303Z/manifest.json.gz",
+      "source_manifest": "raw/outliers-in-the-spectrum-of-iid-matrices-with-bounded-rank-permutations/20261222T142455.895117Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -41777,17 +41777,17 @@
       "title": "An introduction to special relativity for a high school math circle",
       "published_at": "2012-12-22T14:40:19-08:00",
       "modified_at": "2013-01-22T08:24:47-08:00",
-      "last_checked_at": "2026-10-14T09:29:06.347790+00:00",
-      "last_attempted_at": "2026-10-14T16:36:57.444727+00:00",
-      "converted_at": "2026-10-14T16:36:57.803216+00:00",
+      "last_checked_at": "2026-12-22T14:25:26.750503+00:00",
+      "last_attempted_at": "2026-12-22T14:25:04.846886+00:00",
+      "converted_at": "2026-12-22T14:25:26.653794+00:00",
       "converted_modified_at": "2013-01-22T08:24:47-08:00",
-      "next_check_at": "2026-12-22T08:00:00+00:00",
-      "content_sha256": "75d2063128298b145a4b6e5bac9d60f0e45d95475c9d93ed667f42c5990f6595",
+      "next_check_at": "2027-12-22T08:00:00+00:00",
+      "content_sha256": "906f48addee9567ddf8d5c48c474e3a8db938e20f804222dcebe73a8ef5cff22",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/an-introduction-to-special-relativity-for-a-high-school-math-circle.pdf",
       "ir": "ir/an-introduction-to-special-relativity-for-a-high-school-math-circle.json.gz",
       "typst": "typst/an-introduction-to-special-relativity-for-a-high-school-math-circle.typ.gz",
-      "source_manifest": "raw/an-introduction-to-special-relativity-for-a-high-school-math-circle/20261014T092855.658355Z/manifest.json.gz",
+      "source_manifest": "raw/an-introduction-to-special-relativity-for-a-high-school-math-circle/20261222T142504.912589Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -73502,20 +73502,22 @@
       "title": "Modular Arithmetic Challenge",
       "published_at": "2026-06-08T11:51:47-08:00",
       "modified_at": "2026-06-08T15:04:02-08:00",
-      "last_checked_at": "2026-10-14T11:15:55.916714+00:00",
-      "last_attempted_at": "2026-10-14T16:39:23.334217+00:00",
-      "converted_at": "2026-10-14T16:39:23.581893+00:00",
+      "last_checked_at": "2026-12-22T14:24:33.718329+00:00",
+      "last_attempted_at": "2026-12-22T14:24:25.805578+00:00",
+      "converted_at": "2026-12-22T14:24:33.641802+00:00",
       "converted_modified_at": "2026-06-08T15:04:02-08:00",
       "next_check_at": "2027-06-08T08:00:00+00:00",
-      "content_sha256": "0810cc384426e2ece5c40e6f881248947063f508c0f8b7dc45f3e8b640ecd9c9",
+      "content_sha256": "46c1033ac7670a46061bb920dea1f6e2341c6245fe1e6cb3a62e65c1be820b1a",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/modular-arithmetic-challenge.pdf",
       "ir": "ir/modular-arithmetic-challenge.json.gz",
       "typst": "typst/modular-arithmetic-challenge.typ.gz",
-      "source_manifest": "raw/modular-arithmetic-challenge/20261014T111555.134139Z/manifest.json.gz",
+      "source_manifest": "raw/modular-arithmetic-challenge/20261222T142425.870334Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
-      "seen_comments": [],
+      "seen_comments": [
+        "https://terrytao.wordpress.com/2026/06/08/modular-arithmetic-challenge/#comment-700782"
+      ],
       "tags": [
         {
           "id": 789860982,
@@ -81036,17 +81038,17 @@
       "title": "Even more posts, opinion pieces, interviews, and position statements",
       "published_at": "2026-11-21T17:19:10-08:00",
       "modified_at": "2026-11-22T07:26:48-08:00",
-      "last_checked_at": "2026-11-29T15:46:37.936219+00:00",
-      "last_attempted_at": "2026-11-29T15:46:22.989607+00:00",
+      "last_checked_at": "2026-12-22T14:25:42.658473+00:00",
+      "last_attempted_at": "2026-12-22T14:25:26.817896+00:00",
       "converted_at": "2026-11-27T16:51:42.037542+00:00",
       "converted_modified_at": "2026-11-22T07:26:48-08:00",
-      "next_check_at": "2026-12-22T01:19:10+00:00",
+      "next_check_at": "2027-11-21T08:00:00+00:00",
       "content_sha256": "131b2f8dbe7667e98c47c37e5c98e20e86a0bb268aa71f57ebca59e0bcddeaf3",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/even-more-posts-opinion-pieces-interviews-and-position-statements.pdf",
       "ir": "ir/even-more-posts-opinion-pieces-interviews-and-position-statements.json.gz",
       "typst": "typst/even-more-posts-opinion-pieces-interviews-and-position-statements.typ.gz",
-      "source_manifest": "raw/even-more-posts-opinion-pieces-interviews-and-position-statements/20261129T154623.072347Z/manifest.json.gz",
+      "source_manifest": "raw/even-more-posts-opinion-pieces-interviews-and-position-statements/20261222T142526.882701Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81755,17 +81757,17 @@
       "title": "More posts, repositories, interviews",
       "published_at": "2026-12-13T14:07:23-08:00",
       "modified_at": "2026-12-13T14:10:46-08:00",
-      "last_checked_at": "2026-12-21T15:51:07.691412+00:00",
-      "last_attempted_at": "2026-12-21T15:50:56.860092+00:00",
-      "converted_at": "2026-12-21T15:51:07.553213+00:00",
+      "last_checked_at": "2026-12-22T14:24:44.748036+00:00",
+      "last_attempted_at": "2026-12-22T14:24:33.788951+00:00",
+      "converted_at": "2026-12-22T14:24:44.642982+00:00",
       "converted_modified_at": "2026-12-13T14:10:46-08:00",
       "next_check_at": "2027-01-13T22:07:23+00:00",
-      "content_sha256": "c80f36420ff727ae3acb9d0e3a7848af7235fa7e7a3cbba615c082fd3e5c9444",
+      "content_sha256": "bd32999788d06b90ab1b61747f66f015f47f96bff4b1b6f72da99e534f8073d8",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/more-posts-repositories.pdf",
       "ir": "ir/more-posts-repositories.json.gz",
       "typst": "typst/more-posts-repositories.typ.gz",
-      "source_manifest": "raw/more-posts-repositories/20261221T155056.933851Z/manifest.json.gz",
+      "source_manifest": "raw/more-posts-repositories/20261222T142433.854028Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81805,7 +81807,10 @@
         "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700747",
         "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700742",
         "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700741",
-        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700732"
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700732",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700792",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700784",
+        "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comment-700783"
       ],
       "tags": [],
       "categories": [
@@ -81973,21 +81978,28 @@
       "title": "AI and the Infinite Beach of Mathematics",
       "published_at": "2026-12-20T20:19:09-08:00",
       "modified_at": "2026-12-19T20:22:33-08:00",
-      "last_checked_at": "2026-12-21T15:51:31.799959+00:00",
-      "last_attempted_at": "2026-12-21T15:51:29.693683+00:00",
-      "converted_at": "2026-12-21T15:51:31.675581+00:00",
+      "last_checked_at": "2026-12-22T14:24:51.799319+00:00",
+      "last_attempted_at": "2026-12-22T14:24:44.819235+00:00",
+      "converted_at": "2026-12-22T14:24:51.645317+00:00",
       "converted_modified_at": "2026-12-19T20:22:33-08:00",
       "next_check_at": "2026-12-28T04:19:09+00:00",
-      "content_sha256": "c3813299d0e2773dc94f8a91cff2dac2189863c960f787fbc33eb6bf2f529a91",
+      "content_sha256": "a81f044b1b98e0662f2ce78ddbdf0e1e4ea7191d1320f9acc6f7fa77ee9d6c3d",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/ai-and-the-infinite-beach-of-mathematics.pdf",
       "ir": "ir/ai-and-the-infinite-beach-of-mathematics.json.gz",
       "typst": "typst/ai-and-the-infinite-beach-of-mathematics.typ.gz",
-      "source_manifest": "raw/ai-and-the-infinite-beach-of-mathematics/20261221T155129.773270Z/manifest.json.gz",
+      "source_manifest": "raw/ai-and-the-infinite-beach-of-mathematics/20261222T142444.886883Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
-        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700754"
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700754",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700799",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700796",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700795",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700794",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700791",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700788",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700787"
       ],
       "tags": [
         {
@@ -82006,6 +82018,64 @@
         }
       ],
       "categories": [
+        {
+          "id": 279350,
+          "name": "guest blog",
+          "slug": "guest-blog",
+          "url": "https://terrytao.wordpress.com/?cat=279350",
+          "parent_id": 0
+        }
+      ]
+    },
+    "18849": {
+      "id": 18849,
+      "url": "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/",
+      "title": "Frankenstein; or, What Not To Do When Creating New Gods",
+      "published_at": "2026-12-21T13:14:51-08:00",
+      "modified_at": "2026-12-21T13:14:51-08:00",
+      "last_checked_at": "2026-12-22T14:24:55.743131+00:00",
+      "last_attempted_at": "2026-12-22T14:24:51.865261+00:00",
+      "converted_at": "2026-12-22T14:24:55.642549+00:00",
+      "converted_modified_at": "2026-12-21T13:14:51-08:00",
+      "next_check_at": "2026-12-28T21:14:51+00:00",
+      "content_sha256": "cd8e9adf376163428e93c7e3e205a016a1406c3b8d51ad2a083e3af642c29c68",
+      "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
+      "pdf": "pdfs/frankenstein-or-what-not-to-do-when-creating-new-gods.pdf",
+      "ir": "ir/frankenstein-or-what-not-to-do-when-creating-new-gods.json.gz",
+      "typst": "typst/frankenstein-or-what-not-to-do-when-creating-new-gods.typ.gz",
+      "source_manifest": "raw/frankenstein-or-what-not-to-do-when-creating-new-gods/20261222T142451.930124Z/manifest.json.gz",
+      "last_error": null,
+      "pending_comments": [],
+      "seen_comments": [
+        "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700797",
+        "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700793",
+        "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700789",
+        "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700786"
+      ],
+      "tags": [
+        {
+          "id": 14067,
+          "name": "AI",
+          "slug": "ai",
+          "url": "https://terrytao.wordpress.com/tag/ai/",
+          "parent_id": null
+        },
+        {
+          "id": 706049022,
+          "name": "Tanya Klowden",
+          "slug": "tanya-klowden",
+          "url": "https://terrytao.wordpress.com/tag/tanya-klowden/",
+          "parent_id": null
+        }
+      ],
+      "categories": [
+        {
+          "id": 521,
+          "name": "advertising",
+          "slug": "advertising",
+          "url": "https://terrytao.wordpress.com/?cat=521",
+          "parent_id": 47932
+        },
         {
           "id": 279350,
           "name": "guest blog",
@@ -82083,6 +82153,7 @@
     "2026-12-18": 4,
     "2026-12-19": 7,
     "2026-12-20": 9,
-    "2026-12-21": 13
+    "2026-12-21": 13,
+    "2026-12-22": 7
   }
 }
