@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_discovered_at": "2026-12-24T14:07:38.009278+00:00",
+  "last_discovered_at": "2026-12-25T14:05:38.405999+00:00",
   "posts": {
     "7": {
       "id": 7,
@@ -6973,17 +6973,17 @@
       "title": "PCM article: Differential forms",
       "published_at": "2007-12-25T17:07:57-08:00",
       "modified_at": "2018-08-25T07:57:05-08:00",
-      "last_checked_at": "2026-10-14T04:12:31.436057+00:00",
-      "last_attempted_at": "2026-10-14T16:35:07.055602+00:00",
-      "converted_at": "2026-10-14T16:35:07.178718+00:00",
+      "last_checked_at": "2026-12-25T14:06:20.577298+00:00",
+      "last_attempted_at": "2026-12-25T14:06:09.650421+00:00",
+      "converted_at": "2026-12-25T14:06:20.478630+00:00",
       "converted_modified_at": "2018-08-25T07:57:05-08:00",
-      "next_check_at": "2026-12-25T08:00:00+00:00",
-      "content_sha256": "6e0e69c924e60ee15abef31352f39d3b9473c1c4326558b2a3be355da042f944",
+      "next_check_at": "2027-12-25T08:00:00+00:00",
+      "content_sha256": "f30d2e8d55793e9a8e64e6b215d92d2b9dcb314a42d76d13b00d625347e0ec74",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/pcm-article-differential-forms.pdf",
       "ir": "ir/pcm-article-differential-forms.json.gz",
       "typst": "typst/pcm-article-differential-forms.typ.gz",
-      "source_manifest": "raw/pcm-article-differential-forms/20261014T041225.622738Z/manifest.json.gz",
+      "source_manifest": "raw/pcm-article-differential-forms/20261225T140609.717497Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -81207,17 +81207,17 @@
       "title": "G.R.H. Polymath",
       "published_at": "2026-11-24T21:29:41-08:00",
       "modified_at": "2026-11-30T15:59:37-08:00",
-      "last_checked_at": "2026-12-12T22:31:03.863757+00:00",
-      "last_attempted_at": "2026-12-12T22:30:34.919032+00:00",
-      "converted_at": "2026-12-12T22:31:03.664597+00:00",
+      "last_checked_at": "2026-12-25T14:06:45.665845+00:00",
+      "last_attempted_at": "2026-12-25T14:06:20.669976+00:00",
+      "converted_at": "2026-12-25T14:06:45.513125+00:00",
       "converted_modified_at": "2026-11-30T15:59:37-08:00",
-      "next_check_at": "2026-12-25T05:29:41+00:00",
-      "content_sha256": "0db467902b50f274f076f69e338efda65bbb397223e1452b5523458075b5854c",
+      "next_check_at": "2027-11-24T08:00:00+00:00",
+      "content_sha256": "58a798bf3f301847846af76df81ea8448b3991428ff467c09f92cd50473c8584",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/g-r-h-polymath.pdf",
       "ir": "ir/g-r-h-polymath.json.gz",
       "typst": "typst/g-r-h-polymath.typ.gz",
-      "source_manifest": "raw/g-r-h-polymath/20261212T223034.992388Z/manifest.json.gz",
+      "source_manifest": "raw/g-r-h-polymath/20261225T140620.737731Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81988,17 +81988,17 @@
       "title": "AI and the Infinite Beach of Mathematics",
       "published_at": "2026-12-20T20:19:09-08:00",
       "modified_at": "2026-12-19T20:22:33-08:00",
-      "last_checked_at": "2026-12-24T14:10:05.361693+00:00",
-      "last_attempted_at": "2026-12-24T14:09:55.283801+00:00",
-      "converted_at": "2026-12-24T14:10:05.010139+00:00",
+      "last_checked_at": "2026-12-25T14:06:02.667625+00:00",
+      "last_attempted_at": "2026-12-25T14:05:50.657769+00:00",
+      "converted_at": "2026-12-25T14:06:02.454454+00:00",
       "converted_modified_at": "2026-12-19T20:22:33-08:00",
       "next_check_at": "2026-12-28T04:19:09+00:00",
-      "content_sha256": "e1d0af545a8c5504d7826e49f49bd40f211f46b84200ef23c11c593b9185cffd",
+      "content_sha256": "db744a758f86d86893d97a812b1564f3c5488a8bc9f3eac920e3ee800394b507",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/ai-and-the-infinite-beach-of-mathematics.pdf",
       "ir": "ir/ai-and-the-infinite-beach-of-mathematics.json.gz",
       "typst": "typst/ai-and-the-infinite-beach-of-mathematics.typ.gz",
-      "source_manifest": "raw/ai-and-the-infinite-beach-of-mathematics/20261224T140955.376352Z/manifest.json.gz",
+      "source_manifest": "raw/ai-and-the-infinite-beach-of-mathematics/20261225T140550.724820Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -82020,7 +82020,10 @@
         "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700814",
         "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700849",
         "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700843",
-        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700842"
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700842",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700859",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700858",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700857"
       ],
       "tags": [
         {
@@ -82054,17 +82057,17 @@
       "title": "Frankenstein; or, What Not To Do When Creating New Gods",
       "published_at": "2026-12-21T13:14:51-08:00",
       "modified_at": "2026-12-22T09:35:09-08:00",
-      "last_checked_at": "2026-12-24T14:10:12.212108+00:00",
-      "last_attempted_at": "2026-12-24T14:10:05.459093+00:00",
-      "converted_at": "2026-12-24T14:10:12.007385+00:00",
+      "last_checked_at": "2026-12-25T14:06:09.580283+00:00",
+      "last_attempted_at": "2026-12-25T14:06:02.739595+00:00",
+      "converted_at": "2026-12-25T14:06:09.454755+00:00",
       "converted_modified_at": "2026-12-22T09:35:09-08:00",
       "next_check_at": "2026-12-28T21:14:51+00:00",
-      "content_sha256": "3a74ee03978a69d5a11b48c8f5db30ba1a7804c79bb4b1ff5189ab1852786661",
+      "content_sha256": "b6f4f474e14dba7311fe9fed891557a8f317c8b1cebfab5c9fe8767f2dbbfd70",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/frankenstein-or-what-not-to-do-when-creating-new-gods.pdf",
       "ir": "ir/frankenstein-or-what-not-to-do-when-creating-new-gods.json.gz",
       "typst": "typst/frankenstein-or-what-not-to-do-when-creating-new-gods.typ.gz",
-      "source_manifest": "raw/frankenstein-or-what-not-to-do-when-creating-new-gods/20261224T141005.554783Z/manifest.json.gz",
+      "source_manifest": "raw/frankenstein-or-what-not-to-do-when-creating-new-gods/20261225T140602.807801Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -82078,7 +82081,8 @@
         "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700817",
         "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700815",
         "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700844",
-        "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700836"
+        "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700836",
+        "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700856"
       ],
       "tags": [
         {
@@ -82184,6 +82188,7 @@
     "2026-12-21": 13,
     "2026-12-22": 7,
     "2026-12-23": 6,
-    "2026-12-24": 8
+    "2026-12-24": 8,
+    "2026-12-25": 4
   }
 }
