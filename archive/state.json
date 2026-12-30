@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_discovered_at": "2026-12-29T15:14:57.323965+00:00",
+  "last_discovered_at": "2026-12-30T14:33:28.384507+00:00",
   "posts": {
     "7": {
       "id": 7,
@@ -2585,20 +2585,22 @@
       "title": "Open question: The parity problem in sieve theory",
       "published_at": "2007-06-05T14:52:18-08:00",
       "modified_at": "2017-09-21T11:52:38-08:00",
-      "last_checked_at": "2026-10-13T22:39:27.583442+00:00",
-      "last_attempted_at": "2026-10-14T16:34:57.091263+00:00",
-      "converted_at": "2026-10-14T16:34:57.189258+00:00",
+      "last_checked_at": "2026-12-30T14:34:07.923955+00:00",
+      "last_attempted_at": "2026-12-30T14:33:40.670941+00:00",
+      "converted_at": "2026-12-30T14:34:07.455916+00:00",
       "converted_modified_at": "2017-09-21T11:52:38-08:00",
       "next_check_at": "2027-06-05T08:00:00+00:00",
-      "content_sha256": "562bb86e7b9cb6c8fd3cb1bb72580bacfcec754067b157b791de882ef805ddfa",
+      "content_sha256": "57dcc49ed86331b5703f3cade8ab3258b4fe7c9e3f531a22e4b90649c1868706",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/open-question-the-parity-problem-in-sieve-theory.pdf",
       "ir": "ir/open-question-the-parity-problem-in-sieve-theory.json.gz",
       "typst": "typst/open-question-the-parity-problem-in-sieve-theory.typ.gz",
-      "source_manifest": "raw/open-question-the-parity-problem-in-sieve-theory/20261013T223904.719396Z/manifest.json.gz",
+      "source_manifest": "raw/open-question-the-parity-problem-in-sieve-theory/20261230T143340.728635Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
-      "seen_comments": [],
+      "seen_comments": [
+        "https://terrytao.wordpress.com/2007/06/05/open-question-the-parity-problem-in-sieve-theory/#comment-700907"
+      ],
       "tags": [
         {
           "id": 1831206,
@@ -51897,18 +51899,18 @@
       "url": "https://terrytao.wordpress.com/2015/11/02/275a-notes-4-the-central-limit-theorem/",
       "title": "275A, Notes 4: The central limit theorem",
       "published_at": "2015-11-02T19:06:28-08:00",
-      "modified_at": "2026-06-07T11:28:06-08:00",
-      "last_checked_at": "2026-12-29T15:15:32.368773+00:00",
-      "last_attempted_at": "2026-12-29T15:15:09.673185+00:00",
-      "converted_at": "2026-12-29T15:15:31.658921+00:00",
-      "converted_modified_at": "2026-06-07T11:28:06-08:00",
+      "modified_at": "2026-12-29T10:36:39-08:00",
+      "last_checked_at": "2026-12-30T14:35:02.413177+00:00",
+      "last_attempted_at": "2026-12-30T14:34:42.761926+00:00",
+      "converted_at": "2026-12-30T14:35:01.691948+00:00",
+      "converted_modified_at": "2026-12-29T10:36:39-08:00",
       "next_check_at": "2027-11-02T08:00:00+00:00",
-      "content_sha256": "f218887bb54e51f8ae73ee519463cdcd9b8e600c5d0f6c9ded112b67b49965ba",
+      "content_sha256": "d3bc3e7b0167abe1e7bda1108f74486597b18be40e43dd32ec97eb1d59aca7a3",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/275a-notes-4-the-central-limit-theorem.pdf",
       "ir": "ir/275a-notes-4-the-central-limit-theorem.json.gz",
       "typst": "typst/275a-notes-4-the-central-limit-theorem.typ.gz",
-      "source_manifest": "raw/275a-notes-4-the-central-limit-theorem/20261229T151509.728013Z/manifest.json.gz",
+      "source_manifest": "raw/275a-notes-4-the-central-limit-theorem/20261230T143442.821875Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81850,17 +81852,17 @@
       "title": "A motivated explanation of the negative solution to the invariant subspace problem",
       "published_at": "2026-12-15T10:07:52-08:00",
       "modified_at": "2026-12-15T10:07:52-08:00",
-      "last_checked_at": "2026-12-28T17:01:21.524230+00:00",
-      "last_attempted_at": "2026-12-28T17:01:03.156157+00:00",
-      "converted_at": "2026-12-28T17:01:21.373320+00:00",
+      "last_checked_at": "2026-12-30T14:34:30.567712+00:00",
+      "last_attempted_at": "2026-12-30T14:34:07.984872+00:00",
+      "converted_at": "2026-12-30T14:34:30.433645+00:00",
       "converted_modified_at": "2026-12-15T10:07:52-08:00",
       "next_check_at": "2027-01-15T18:07:52+00:00",
-      "content_sha256": "754ed037578a2edfa56e135b4ee5ffff002536cca952f6b9cf94f501bbed555b",
+      "content_sha256": "b35c87737041c7ff973ec05678e4de52e8fcf2114ca554e61d67af200739ec1a",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem.pdf",
       "ir": "ir/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem.json.gz",
       "typst": "typst/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem.typ.gz",
-      "source_manifest": "raw/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/20261228T170103.242360Z/manifest.json.gz",
+      "source_manifest": "raw/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/20261230T143408.070652Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -81901,7 +81903,10 @@
         "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700899",
         "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700898",
         "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700897",
-        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700889"
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700889",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700918",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700911",
+        "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comment-700910"
       ],
       "tags": [
         {
@@ -81999,17 +82004,17 @@
       "title": "AI and the Infinite Beach of Mathematics",
       "published_at": "2026-12-20T20:19:09-08:00",
       "modified_at": "2026-12-19T20:22:33-08:00",
-      "last_checked_at": "2026-12-29T15:15:44.871233+00:00",
-      "last_attempted_at": "2026-12-29T15:15:32.463527+00:00",
-      "converted_at": "2026-12-29T15:15:44.622745+00:00",
+      "last_checked_at": "2026-12-30T14:34:42.681400+00:00",
+      "last_attempted_at": "2026-12-30T14:34:30.630469+00:00",
+      "converted_at": "2026-12-30T14:34:42.434177+00:00",
       "converted_modified_at": "2026-12-19T20:22:33-08:00",
       "next_check_at": "2027-01-21T04:19:09+00:00",
-      "content_sha256": "49924b3e19f29040efbb0bc2beba0eb3b6b125713f50fa229bf5415665af4864",
+      "content_sha256": "1cb94939e007be10cd962eaab42f5f127681a935ceff8f6636dcb80409d3aeeb",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/ai-and-the-infinite-beach-of-mathematics.pdf",
       "ir": "ir/ai-and-the-infinite-beach-of-mathematics.json.gz",
       "typst": "typst/ai-and-the-infinite-beach-of-mathematics.typ.gz",
-      "source_manifest": "raw/ai-and-the-infinite-beach-of-mathematics/20261229T151532.524937Z/manifest.json.gz",
+      "source_manifest": "raw/ai-and-the-infinite-beach-of-mathematics/20261230T143430.713667Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -82038,7 +82043,9 @@
         "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700880",
         "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700869",
         "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700901",
-        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700906"
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700906",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700915",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comment-700913"
       ],
       "tags": [
         {
@@ -82215,6 +82222,7 @@
     "2026-12-26": 5,
     "2026-12-27": 6,
     "2026-12-28": 10,
-    "2026-12-29": 6
+    "2026-12-29": 6,
+    "2026-12-30": 4
   }
 }
