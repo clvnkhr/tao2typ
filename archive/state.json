@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_discovered_at": "2027-01-01T15:11:23.974830+00:00",
+  "last_discovered_at": "2027-01-02T13:55:53.745558+00:00",
   "posts": {
     "7": {
       "id": 7,
@@ -25747,17 +25747,17 @@
       "title": "254A, Notes 0a: Stirling’s formula",
       "published_at": "2010-01-02T21:30:40-08:00",
       "modified_at": "2016-09-19T17:21:32-08:00",
-      "last_checked_at": "2026-10-14T07:14:53.306923+00:00",
-      "last_attempted_at": "2026-10-14T16:36:00.123548+00:00",
-      "converted_at": "2026-10-14T16:36:00.436681+00:00",
+      "last_checked_at": "2027-01-02T13:56:33.397704+00:00",
+      "last_attempted_at": "2027-01-02T13:56:17.074878+00:00",
+      "converted_at": "2027-01-02T13:56:32.851059+00:00",
       "converted_modified_at": "2016-09-19T17:21:32-08:00",
-      "next_check_at": "2027-01-02T08:00:00+00:00",
-      "content_sha256": "5a75347010344e502721505808bc11f9b6677647e3ff952be010365667a4af06",
+      "next_check_at": "2028-01-02T08:00:00+00:00",
+      "content_sha256": "ef7b31074517366f5cbbe332120300f43fadb7f93273eafb3698e4f3f6358476",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/254a-notes-0a-stirlings-formula.pdf",
       "ir": "ir/254a-notes-0a-stirlings-formula.json.gz",
       "typst": "typst/254a-notes-0a-stirlings-formula.typ.gz",
-      "source_manifest": "raw/254a-notes-0a-stirlings-formula/20261014T071443.285425Z/manifest.json.gz",
+      "source_manifest": "raw/254a-notes-0a-stirlings-formula/20270102T135617.148847Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [],
@@ -82089,17 +82089,17 @@
       "title": "Frankenstein; or, What Not To Do When Creating New Gods",
       "published_at": "2026-12-21T13:14:51-08:00",
       "modified_at": "2026-12-22T09:35:09-08:00",
-      "last_checked_at": "2027-01-01T15:11:59.253895+00:00",
-      "last_attempted_at": "2027-01-01T15:11:49.610781+00:00",
-      "converted_at": "2027-01-01T15:11:59.033487+00:00",
+      "last_checked_at": "2027-01-02T13:56:16.985488+00:00",
+      "last_attempted_at": "2027-01-02T13:56:06.046627+00:00",
+      "converted_at": "2027-01-02T13:56:16.793933+00:00",
       "converted_modified_at": "2026-12-22T09:35:09-08:00",
       "next_check_at": "2027-01-21T21:14:51+00:00",
-      "content_sha256": "8de3cdeb926be97dc48265034397d2a6289979dc4ddbabcd75426d053f4975c0",
+      "content_sha256": "c253264c42c313d72c05ae63ab32d0fdb49bb0ad7e52cb2703125394179acf1d",
       "converter_fingerprint": "cea8a43b834cd87f14caba952a1800edcbcae5b871d4bbf46f1fa079f42dfd5b",
       "pdf": "pdfs/frankenstein-or-what-not-to-do-when-creating-new-gods.pdf",
       "ir": "ir/frankenstein-or-what-not-to-do-when-creating-new-gods.json.gz",
       "typst": "typst/frankenstein-or-what-not-to-do-when-creating-new-gods.typ.gz",
-      "source_manifest": "raw/frankenstein-or-what-not-to-do-when-creating-new-gods/20270101T151149.699768Z/manifest.json.gz",
+      "source_manifest": "raw/frankenstein-or-what-not-to-do-when-creating-new-gods/20270102T135606.130104Z/manifest.json.gz",
       "last_error": null,
       "pending_comments": [],
       "seen_comments": [
@@ -82126,7 +82126,8 @@
         "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700928",
         "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700917",
         "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700948",
-        "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700945"
+        "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700945",
+        "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comment-700957"
       ],
       "tags": [
         {
@@ -82240,6 +82241,7 @@
     "2026-12-29": 6,
     "2026-12-30": 4,
     "2026-12-31": 9,
-    "2027-01-01": 6
+    "2027-01-01": 6,
+    "2027-01-02": 2
   }
 }
